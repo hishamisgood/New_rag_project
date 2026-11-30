@@ -5,3 +5,5 @@ chroma_db/
 venv/
 .venv/
 rag_evaluation_report.json
+.cache/
+data\ (2).zip
